@@ -1,0 +1,84 @@
+body {
+  font-family: Tahoma, Arial, sans-serif;
+}
+.product-image {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  background: #fff;
+}
+
+header ul li a {
+  text-decoration: none;
+}
+
+#menu > .container > h2 {
+  color: #198754;
+}
+
+h1 + p {
+  line-height: 2;
+}
+h3 ~ p {
+  color: #6c757d;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+#orderForm input:focus {
+  border-color: #198754;
+}
+
+tbody tr:first-child {
+  font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+#home p.lead::first-letter {
+  font-size: 1.5em;
+  color: #198754;
+}
+
+#nutrition h2::after {
+  content: " 🍽️";
+}
+
+#menu .row {
+  display: flex;
+  flex-flow: row wrap;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  align-content: space-between;
+}
+#menu .col {
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 300px;
+  margin: 8px;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.card-body .btn {
+  align-self: flex-start;
+}
+
+footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer .container p:first-child {
+  order: 3;
+}
